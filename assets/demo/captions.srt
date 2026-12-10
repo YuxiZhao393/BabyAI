@@ -1,0 +1,35 @@
+1
+00:00:00,150 --> 00:00:03,900
+Two frozen policies, matched training budget, identical layouts.
+
+2
+00:00:04,100 --> 00:00:08,100
+First, the blue box. FiLM reaches the target in five steps.
+
+3
+00:00:08,200 --> 00:00:11,800
+The baseline repeats a turning loop.
+
+4
+00:00:11,900 --> 00:00:16,800
+Repeated steps are skipped. It still times out at step thirty-six.
+
+5
+00:00:17,100 --> 00:00:22,000
+Now, the green box. The baseline succeeds in six steps.
+
+6
+00:00:22,100 --> 00:00:25,800
+FiLM gets stuck facing a red key.
+
+7
+00:00:25,900 --> 00:00:29,800
+Repeated blocked moves are skipped. It also times out.
+
+8
+00:00:30,150 --> 00:00:34,800
+FiLM improves average success, but does not fix every case.
+
+9
+00:00:34,950 --> 00:00:39,800
+These selected examples illustrate behavior, not how often it occurs.

@@ -1,0 +1,16 @@
+# CPU torch is installed separately by scripts/setup.sh from its official wheel index.
+numpy==1.26.4
+gymnasium==1.1.1
+minigrid==3.1.0
+pygame-ce==2.5.8
+matplotlib==3.9.4
+pillow==11.1.0
+imageio==2.37.0
+imageio-ffmpeg==0.6.0
+# PyTorch runtime dependencies; same versions as the recorded experiment environment.
+filelock==4.1.0
+typing_extensions==4.16.0
+networkx==3.4.2
+Jinja2==3.1.6
+fsspec==2026.9.0
+sympy==1.13.1

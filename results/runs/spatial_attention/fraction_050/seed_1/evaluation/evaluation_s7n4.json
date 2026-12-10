@@ -1,0 +1,8 @@
+{
+  "environment": "BabyAI-GoToLocalS7N4-v0",
+  "episodes": 300,
+  "success_rate": 0.48,
+  "mean_return": 0.4286326530612244,
+  "median_successful_length": 4.0,
+  "evaluation_seconds": 3.138531720265746
+}

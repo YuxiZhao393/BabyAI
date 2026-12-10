@@ -1,0 +1,166 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "variant": "baseline",
+      "seed": 5000006,
+      "mission": "go to the blue box",
+      "success": false,
+      "steps": 36,
+      "return": 0.0,
+      "target_visible_steps": 19,
+      "final_state": {
+        "position": [
+          3,
+          3
+        ],
+        "direction": 0,
+        "front_type": "box",
+        "front_color": "yellow",
+        "target_visible": true
+      },
+      "image": "baseline_5000006_final.png"
+    },
+    {
+      "variant": "baseline",
+      "seed": 5000050,
+      "mission": "go to the green box",
+      "success": true,
+      "steps": 6,
+      "return": 0.85,
+      "target_visible_steps": 5,
+      "final_state": {
+        "position": [
+          2,
+          2
+        ],
+        "direction": 0,
+        "front_type": "box",
+        "front_color": "green",
+        "target_visible": true
+      },
+      "image": "baseline_5000050_final.png"
+    },
+    {
+      "variant": "film",
+      "seed": 5000006,
+      "mission": "go to the blue box",
+      "success": true,
+      "steps": 5,
+      "return": 0.875,
+      "target_visible_steps": 5,
+      "final_state": {
+        "position": [
+          3,
+          4
+        ],
+        "direction": 0,
+        "front_type": "box",
+        "front_color": "blue",
+        "target_visible": true
+      },
+      "image": "film_5000006_final.png"
+    },
+    {
+      "variant": "film",
+      "seed": 5000036,
+      "mission": "go to the grey ball",
+      "success": false,
+      "steps": 36,
+      "return": 0.0,
+      "target_visible_steps": 0,
+      "final_state": {
+        "position": [
+          3,
+          2
+        ],
+        "direction": 3,
+        "front_type": "key",
+        "front_color": "yellow",
+        "target_visible": false
+      },
+      "image": "film_5000036_final.png"
+    },
+    {
+      "variant": "film",
+      "seed": 5000050,
+      "mission": "go to the green box",
+      "success": false,
+      "steps": 36,
+      "return": 0.0,
+      "target_visible_steps": 36,
+      "final_state": {
+        "position": [
+          4,
+          3
+        ],
+        "direction": 3,
+        "front_type": "key",
+        "front_color": "red",
+        "target_visible": true
+      },
+      "image": "film_5000050_final.png"
+    },
+    {
+      "variant": "film",
+      "seed": 5000101,
+      "mission": "go to the red ball",
+      "success": false,
+      "steps": 36,
+      "return": 0.0,
+      "target_visible_steps": 36,
+      "final_state": {
+        "position": [
+          1,
+          3
+        ],
+        "direction": 3,
+        "front_type": "box",
+        "front_color": "red",
+        "target_visible": true
+      },
+      "image": "film_5000101_final.png"
+    },
+    {
+      "variant": "film",
+      "seed": 5000287,
+      "mission": "go to the grey ball",
+      "success": false,
+      "steps": 36,
+      "return": 0.0,
+      "target_visible_steps": 36,
+      "final_state": {
+        "position": [
+          3,
+          2
+        ],
+        "direction": 0,
+        "front_type": "key",
+        "front_color": "grey",
+        "target_visible": true
+      },
+      "image": "film_5000287_final.png"
+    },
+    {
+      "variant": "film",
+      "seed": 5000292,
+      "mission": "go to a green ball",
+      "success": false,
+      "steps": 36,
+      "return": 0.0,
+      "target_visible_steps": 36,
+      "final_state": {
+        "position": [
+          1,
+          3
+        ],
+        "direction": 0,
+        "front_type": "key",
+        "front_color": "green",
+        "target_visible": true
+      },
+      "image": "film_5000292_final.png"
+    }
+  ],
+  "actions_verified": 227
+}

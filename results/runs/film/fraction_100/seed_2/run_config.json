@@ -1,0 +1,71 @@
+{
+  "variant": "film",
+  "initialization_seed": 2,
+  "fraction": 1.0,
+  "train_episodes": 4000,
+  "train_transitions": 14699,
+  "validation_transitions": 1856,
+  "dataset_sha256": "16d32776644ab5d59b4111f5f329bcd5b3e85c78ec1a6b8a568be68aabce1c5e",
+  "parameter_count": 215079,
+  "shared_initialization_sha256": "bdc36606ad592c451599b66487d27947b50d02c49d456a2b02da4883a1c0e548",
+  "sampler_mode": "shuffle_without_replacement",
+  "samples_per_epoch": 14699,
+  "config": {
+    "env_id": "BabyAI-GoToLocalS6N3-v0",
+    "transfer_env_id": "BabyAI-GoToLocalS7N4-v0",
+    "demo_episodes": 5000,
+    "train_episodes": 4000,
+    "validation_episodes": 500,
+    "heldout_episodes": 500,
+    "split_seed": 20261020,
+    "subset_seed": 4220,
+    "shuffle_seed": 12345,
+    "initialization_seeds": [
+      0,
+      1,
+      2
+    ],
+    "fractions": [
+      0.2,
+      0.5,
+      1.0
+    ],
+    "test_seed_start": 5000000,
+    "transfer_seed_start": 6000000,
+    "evaluation_episodes": 300,
+    "epochs": 30,
+    "early_stopping_patience": 5,
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "word_embedding_dim": 32,
+    "hidden_units": 128,
+    "cnn_channels": [
+      16,
+      32
+    ],
+    "torch_threads": 1,
+    "evaluation_action_selection": "argmax",
+    "checkpoint_selection": "validation_action_accuracy_strict_improvement_earliest_tie",
+    "variants": [
+      "baseline",
+      "film",
+      "spatial_attention"
+    ],
+    "released_fractions": {
+      "baseline": [
+        0.2,
+        0.5,
+        1.0
+      ],
+      "film": [
+        1.0
+      ],
+      "spatial_attention": [
+        0.2,
+        0.5,
+        1.0
+      ]
+    }
+  }
+}

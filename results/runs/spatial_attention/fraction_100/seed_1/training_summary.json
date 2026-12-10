@@ -1,0 +1,13 @@
+{
+  "best_epoch": 30,
+  "epochs_completed": 30,
+  "best_validation_accuracy": 0.880926724137931,
+  "heldout_action_metrics": {
+    "loss": 0.31282902891917896,
+    "accuracy": 0.8682795698924731,
+    "transitions": 1860
+  },
+  "training_seconds": 36.717643124982715,
+  "checkpoint_sha256": "4ae8772bd9ac630044196e514ecd25f5aa0c7a342bd77fd84fe43574c80a6f8c",
+  "original_checkpoint_sha256": "de108ba78af15307529e73b06c3739bb47db68455904af57965e580f19d9cd6f"
+}

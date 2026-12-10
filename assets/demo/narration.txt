@@ -1,0 +1,9 @@
+Two frozen policies, matched training budget, identical layouts.
+First, the blue box. FiLM reaches the target in five steps.
+The baseline repeats a turning loop.
+Repeated steps are skipped. It still times out at step thirty-six.
+Now, the green box. The baseline succeeds in six steps.
+FiLM gets stuck facing a red key.
+Repeated blocked moves are skipped. It also times out.
+FiLM improves average success, but does not fix every case.
+These selected examples illustrate behavior, not how often it occurs.

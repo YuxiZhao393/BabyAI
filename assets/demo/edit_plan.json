@@ -1,0 +1,63 @@
+{
+  "duration_seconds": 40,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "captions": [
+    {
+      "start": 0.15,
+      "end": 3.9,
+      "text": "Two frozen policies, matched training budget, identical layouts."
+    },
+    {
+      "start": 4.1,
+      "end": 8.1,
+      "text": "First, the blue box. FiLM reaches the target in five steps."
+    },
+    {
+      "start": 8.2,
+      "end": 11.8,
+      "text": "The baseline repeats a turning loop."
+    },
+    {
+      "start": 11.9,
+      "end": 16.8,
+      "text": "Repeated steps are skipped. It still times out at step thirty-six."
+    },
+    {
+      "start": 17.1,
+      "end": 22.0,
+      "text": "Now, the green box. The baseline succeeds in six steps."
+    },
+    {
+      "start": 22.1,
+      "end": 25.8,
+      "text": "FiLM gets stuck facing a red key."
+    },
+    {
+      "start": 25.9,
+      "end": 29.8,
+      "text": "Repeated blocked moves are skipped. It also times out."
+    },
+    {
+      "start": 30.15,
+      "end": 34.8,
+      "text": "FiLM improves average success, but does not fix every case."
+    },
+    {
+      "start": 34.95,
+      "end": 39.8,
+      "text": "These selected examples illustrate behavior, not how often it occurs."
+    }
+  ],
+  "cases": [
+    5000006,
+    5000050
+  ],
+  "omission_rule": "Show first9actions, mark omission of10\u201335, then show verified final state at36; successful trajectories shown completely.",
+  "quantitative_source": "V2 new_confirm, full-data baseline and FiLM, three training initializations",
+  "model_states_and_actions_edited": false,
+  "new_performance_evaluation": false
+}

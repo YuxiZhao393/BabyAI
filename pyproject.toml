@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "babyai-language-grounding"
+version = "1.0.0"
+description = "Controlled BabyAI imitation learning with FiLM and spatial attention"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch==2.5.1", "numpy==1.26.4", "gymnasium==1.1.1", "minigrid==3.1.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

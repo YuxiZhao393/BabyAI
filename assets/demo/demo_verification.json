@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "frames": 960,
+  "fps": 24,
+  "duration": 40.022,
+  "English_narration": true,
+  "English_captions": true,
+  "verified_existing_actions": 83,
+  "repetitive_omitted_actions": "10\u201335, separately in each failing rollout",
+  "verified_terminal_state_shown": 36,
+  "video_sha256": "30ab816929c224bf51d29baff22956e9f67f1d4b91730b4b178698017b21a762",
+  "new_training_or_performance_evaluation": false
+}

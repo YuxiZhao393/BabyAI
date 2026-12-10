@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "full_forward_equivalence_checkpoints": 21,
+  "heldout_observations_per_checkpoint": 1860,
+  "retrained_full_data_seed0": [
+    "baseline",
+    "film",
+    "spatial_attention"
+  ],
+  "retrained_best_checkpoints_bit_identical": true,
+  "repeated_online_evaluation_policies": [
+    "baseline",
+    "film",
+    "spatial_attention"
+  ],
+  "repeated_online_evaluation_episodes": 1800,
+  "all_raw_episode_fields_match": true,
+  "expert_regeneration_episodes": 5000,
+  "expert_regeneration_transitions": 18415,
+  "expert_arrays_episode_table_and_splits_exact": true,
+  "original_experiment_results_modified": false,
+  "environment": "Existing matchedPython3.10/PyTorch2.5.1+cpu environment,read-only;noinstallation"
+}

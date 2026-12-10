@@ -1,0 +1,10 @@
+{
+  "independent_unit": "training initialization",
+  "runs_per_condition": 3,
+  "sd": "sample standard deviation;ddof1",
+  "ci": "paired Student-t over3seed differences;df2;t=.975quantile4.302652729911275;unadjusted",
+  "seeds_per_task": 300,
+  "training_runs": 21,
+  "evaluation_episodes": 12600,
+  "selection": "published subset of a larger exploration;not a claim that no other methods were tested"
+}

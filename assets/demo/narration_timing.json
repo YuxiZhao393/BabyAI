@@ -1,0 +1,73 @@
+{
+  "type": "AI-generated English narration",
+  "engine": "piper-tts1.3.0",
+  "voice": "en_US-lessac-high",
+  "compute": "CPU;2intra_op_threads;1inter_op_thread",
+  "seconds": 40,
+  "sample_rate": 48000,
+  "segments": [
+    {
+      "text": "Two frozen policies, matched training budget, identical layouts.",
+      "caption_start": 0.15,
+      "caption_end": 3.9,
+      "spoken_seconds": 3.65265306122449,
+      "tempo_factor": 1.0719348926785326
+    },
+    {
+      "text": "First, the blue box. FiLM reaches the target in five steps.",
+      "caption_start": 4.1,
+      "caption_end": 8.1,
+      "spoken_seconds": 3.8940589569161,
+      "tempo_factor": 1.0627594627594628
+    },
+    {
+      "text": "The baseline repeats a turning loop.",
+      "caption_start": 8.2,
+      "caption_end": 11.8,
+      "spoken_seconds": 1.9277097505668934,
+      "tempo_factor": 1.0
+    },
+    {
+      "text": "Repeated steps are skipped. It still times out at step thirty-six.",
+      "caption_start": 11.9,
+      "caption_end": 16.8,
+      "spoken_seconds": 3.773922902494331,
+      "tempo_factor": 1.0
+    },
+    {
+      "text": "Now, the green box. The baseline succeeds in six steps.",
+      "caption_start": 17.1,
+      "caption_end": 22.0,
+      "spoken_seconds": 3.9585034013605442,
+      "tempo_factor": 1.0
+    },
+    {
+      "text": "FiLM gets stuck facing a red key.",
+      "caption_start": 22.1,
+      "caption_end": 25.8,
+      "spoken_seconds": 2.3341496598639457,
+      "tempo_factor": 1.0
+    },
+    {
+      "text": "Repeated blocked moves are skipped. It also times out.",
+      "caption_start": 25.9,
+      "caption_end": 29.8,
+      "spoken_seconds": 3.388571428571429,
+      "tempo_factor": 1.0
+    },
+    {
+      "text": "FiLM improves average success, but does not fix every case.",
+      "caption_start": 30.15,
+      "caption_end": 34.8,
+      "spoken_seconds": 4.154648526077097,
+      "tempo_factor": 1.0
+    },
+    {
+      "text": "These selected examples illustrate behavior, not how often it occurs.",
+      "caption_start": 34.95,
+      "caption_end": 39.8,
+      "spoken_seconds": 4.467800453514739,
+      "tempo_factor": 1.0
+    }
+  ]
+}

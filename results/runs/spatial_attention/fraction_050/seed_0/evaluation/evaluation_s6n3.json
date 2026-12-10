@@ -1,0 +1,8 @@
+{
+  "environment": "BabyAI-GoToLocalS6N3-v0",
+  "episodes": 300,
+  "success_rate": 0.7466666666666667,
+  "mean_return": 0.6467500000000002,
+  "median_successful_length": 5.0,
+  "evaluation_seconds": 1.4628228321671486
+}
