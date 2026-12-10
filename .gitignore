@@ -1,0 +1,44 @@
+# Local interpreters, caches and package build products
+.venv/
+.env
+.env.*
+.cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Optional model/video release assets: keep locally, distribute separately.
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+
+# New experiments and local media renders; curated published results/ are tracked.
+/runs/
+/outputs/
+/logs/
+*.log
+*.tmp
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Editor / OS metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
